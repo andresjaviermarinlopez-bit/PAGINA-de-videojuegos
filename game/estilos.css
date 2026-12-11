@@ -1,0 +1,5 @@
+.card {
+  background:
+    linear-gradient(to top, rgba(0,0,0,.7), transparent),
+    url("img/minecraft.jpg") center/cover no-repeat;
+}
